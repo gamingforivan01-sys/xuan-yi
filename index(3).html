@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#29251f"><meta name="description" content="玄易 XUAN YI 玄空飞星学习与住宅资料体验系统">
+
+<title>玄易 XUAN YI｜玄空飞星个人体验版 1.7.3</title>
+<style>
+:root{--ink:#29251f;--muted:#777064;--gold:#b99555;--gold2:#e5d3a9;--paper:#f6f2e9;--card:#fffdf8;--line:#e7dfd0;--sage:#e8eee6;--red:#9b5144;--shadow:0 12px 35px rgba(54,43,26,.08)}*{box-sizing:border-box}body{margin:0;background:var(--paper);padding-bottom:env(safe-area-inset-bottom);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans SC","PingFang SC",sans-serif;line-height:1.55}.top{background:linear-gradient(125deg,#29251f,#514331);color:#fff;padding:22px 18px 18px;position:sticky;top:0;z-index:5;box-shadow:0 6px 22px #29251f22}.topin{max-width:920px;margin:auto}.brand{display:flex;align-items:center;gap:12px}.mark{width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,#e6d1a1,#b28b4c);display:grid;place-items:center;color:#30291e;font-size:27px;font-weight:800}.brand h1{font-size:19px;letter-spacing:1.4px;margin:0}.brand small{display:block;color:#d9c9a5;font-size:11px;letter-spacing:2px}.tag{font-size:12px;color:#eadfc9;margin:13px 0 0}.nav{display:flex;gap:8px;overflow:auto;margin-top:16px;padding-bottom:2px}.nav button{white-space:nowrap;border:1px solid #81745f;background:transparent;color:#f8f1e4;border-radius:30px;padding:9px 14px;font-size:13px}.nav button.active{background:#d9bd83;color:#29251f;border-color:#d9bd83;font-weight:700}main{max-width:920px;margin:20px auto;padding:0 14px 60px}.hero{background:linear-gradient(135deg,#efe3c8,#fbf8f0 70%);border:1px solid #e5d6b8;border-radius:22px;padding:20px;box-shadow:var(--shadow)}.eyebrow{font-size:11px;letter-spacing:2px;color:#967947;font-weight:700}.hero h2{font-size:24px;margin:6px 0}.hero p{margin:6px 0;color:#62594c}.pill{display:inline-block;background:#e9dfca;color:#70572e;border-radius:30px;padding:5px 10px;font-size:11px;margin:6px 5px 0 0}.section{display:none}.section.active{display:block}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:17px;margin-top:15px;box-shadow:var(--shadow)}h3{font-size:17px;margin:0 0 10px}h4{margin:0 0 5px}.muted{color:var(--muted);font-size:13px}.grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;max-width:520px;margin:12px auto}.cell{background:#f4eddf;border:1px solid #e4d6bb;border-radius:13px;min-height:104px;padding:10px 5px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;cursor:pointer;transition:.15s}.cell:focus,.cell.selected{outline:2px solid var(--gold);background:#efe0bd;transform:translateY(-1px)}.cell .num{font-size:27px;line-height:1.15;font-weight:800;color:#987443}.cell .star{font-size:13px;font-weight:700}.cell .gua{font-size:11px;color:#817665}.cell .elem{font-size:10px;color:#9a8c76}.detail{background:#f8f4eb;border-radius:14px;padding:14px;margin-top:12px;min-height:118px}.detail .big{font-size:26px;color:#a27d43;font-weight:800}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.starlist{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.starbtn{border:1px solid var(--line);background:#fffdf8;border-radius:12px;padding:11px;text-align:left;color:var(--ink)}.starbtn b{display:block;font-size:14px}.starbtn span{font-size:11px;color:var(--muted)}.starbtn.active{border-color:var(--gold);background:#f4ead5}.notice{border-left:3px solid var(--gold);background:#f7f1e5;padding:12px 13px;border-radius:0 12px 12px 0;font-size:13px;color:#655b4c}.warn{border-left-color:var(--red);background:#f8eeeb}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;font-size:12px;color:#665e52;margin-bottom:5px}input,select,textarea{width:100%;border:1px solid #ddd3c1;background:#fffefa;border-radius:10px;padding:11px 12px;color:var(--ink);font:inherit;font-size:14px}input:focus,select:focus,textarea:focus{outline:2px solid #d8c08f;border-color:transparent}.btn{border:0;border-radius:12px;padding:11px 16px;background:var(--ink);color:#fff;font-weight:650;font-size:14px;cursor:pointer}.btn.secondary{background:#eee5d5;color:#493b26}.btn.gold{background:#b99555;color:#241e15}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.footer{text-align:center;color:#938979;font-size:11px;padding:20px 8px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#29251f;color:#fff;padding:10px 16px;border-radius:30px;font-size:13px;opacity:0;pointer-events:none;transition:.2s;z-index:10}.toast.show{opacity:1}.mini{font-size:11px;color:#8b806e}.periods{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.period{border:1px solid var(--line);background:#fffdf8;border-radius:13px;padding:12px;text-align:left;color:var(--ink);font:inherit;cursor:pointer;touch-action:manipulation;min-height:130px;width:100%;-webkit-tap-highlight-color:transparent}.period.current{border:1px solid var(--line);background:#fffdf8}.period.selected{outline:3px solid var(--gold);outline-offset:1px;background:#f1e4c8;box-shadow:0 5px 16px #8c6b3522}.period b{display:block}.period small{color:var(--muted)}.period .tap{display:block;margin-top:8px;color:#987443;font-size:11px;font-weight:700}.period:focus-visible,.btn:focus-visible,.nav button:focus-visible{outline:3px solid #b99555;outline-offset:3px}@media(max-width:560px){.formgrid,.two{grid-template-columns:1fr}.cell{min-height:90px}.starlist{grid-template-columns:repeat(3,1fr)}.hero h2{font-size:21px}.top{padding-top:16px}.periods{grid-template-columns:repeat(2,minmax(0,1fr))}.period{min-height:120px;padding:10px}.period b{font-size:15px}}
+
+.compass-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-top:14px}
+.mountain-btn{border:1px solid var(--line);background:#fffdf8;border-radius:11px;padding:10px 5px;color:var(--ink);font:inherit;cursor:pointer;min-height:72px;touch-action:manipulation}
+.mountain-btn b{display:block;font-size:20px;color:#9a7844}
+.mountain-btn span{display:block;font-size:10px;color:var(--muted)}
+.mountain-btn.selected{outline:2px solid var(--gold);background:#f2e5ca}
+.mountain-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.direction-card{border:1px solid var(--line);border-radius:12px;padding:10px;background:#fffdf8}
+@media(max-width:560px){.compass-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+</style>
+</head>
+<body>
+<header class="top"><div class="topin"><div class="brand"><div class="mark">玄</div><div><h1>玄易 XUAN YI</h1><small>XUAN KONG FLYING STARS</small></div></div><div class="tag">知命而不认命，明势而不迷信。｜先研究、再计算、后解读。</div><nav class="nav" aria-label="主导航"><button class="active" data-tab="home">首页</button><button data-tab="luoshu">洛书九宫</button><button data-tab="stars">九星百科</button><button data-tab="period">三元九运</button><button data-tab="compass">二十四山</button><button data-tab="house">住宅资料</button><button data-tab="rules">研究规范</button></nav></div></header>
+<main>
+<section id="home" class="section active"><div class="hero"><div class="eyebrow">XUAN YI · LEARNING STUDIO</div><h2>玄空飞星个人体验版 1.7</h2><p>先认识九宫与九星，再逐步学习三元九运、住宅资料和时间变化。这里是可操作的学习原型，不会把未验证的算法伪装成专业排盘。</p><span class="pill">九宫互动</span><span class="pill">九星资料</span><span class="pill">多住宅档案保存</span><span class="pill">资料本机保存</span><span class="pill">操作引导</span><span class="pill">二十四山学习</span></div>
+<div class="card"><h3>第一次使用？</h3>
+<p class="muted">建议按这个顺序体验：先认识洛书九宫，再查看九星资料，然后学习三元九运和二十四山。若要记录住宅，进入「住宅资料」填写你已知的内容；不确定的项目可以留空。</p>
+<div class="notice">本版是可实际操作的个人学习与资料管理工具。专业宅盘自动计算、实时 AI 对话、云端同步尚未接入，不会假装提供未经验证的风水结论。</div></div>
+<div class="card"><h3>从这里开始</h3><div class="two"><button class="btn gold" onclick="go('luoshu')">认识洛书九宫</button><button class="btn secondary" onclick="go('stars')">查看九星资料</button></div></div>
+<div class="card"><h3>当前研究状态</h3><div class="notice">当前按常见三元九运框架展示基础学习资料。九宫图为洛书基础数序示意，并非某一住宅的运盘、山盘或向盘。</div><p class="muted">专业住宅飞星排盘仍待完成流派选择、坐向测量标准、起运规则和独立案例验证后开放。</p></div>
+<div class="card"><h3>玄易开发原则</h3><div class="two"><div><b>专业</b><p class="muted">规则先核实，计算可追溯。</p></div><div><b>诚信</b><p class="muted">资料不足就说明限制，不制造恐惧。</p></div></div></div></section>
+<section id="luoshu" class="section"><div class="card"><div class="eyebrow">LESSON 01</div><h3>洛书九宫｜点击任一宫位</h3><p class="muted">以下为常见洛书九宫数序：四、九、二／三、五、七／八、一、六。点击方格查看对应九星的基础资料。</p><div class="grid9" id="grid9"></div><div class="detail" id="palaceDetail"><div class="muted">选择一个宫位，查看星名、五行与传统象义关键词。</div></div><p class="mini">方位示意：南在上、北在下。此图用于认识洛书基础结构，不代表住宅实际方位盘。</p></div></section>
+<section id="stars" class="section"><div class="card"><div class="eyebrow">LESSON 02</div><h3>九星基础资料</h3><p class="muted">选择一颗星，阅读其传统名称、五行及常见象义。不同流派与具体盘局的解释会有差异。</p><div class="starlist" id="starList"></div><div class="detail" id="starDetail"><div class="muted">选择一颗星开始认识。</div></div></div></section>
+<section id="period" class="section"><div class="card"><div class="eyebrow">LESSON 03</div><h3>三元九运时间框架</h3><p class="muted">常见三元九运划分：三元各60年，每运20年。以下年份是常用公历年表，交运时刻及边界规则仍需按选定流派确认。</p><div class="periods" id="periods"></div><div class="detail" id="periodDetail"><div class="muted">点击任一运，查看该运的时间与当运星说明。</div></div><div class="notice" style="margin-top:13px" id="currentYearNote">按常见年表处于下元九运（2024–2043）。此信息仅用于学习时间框架，不等于自动完成住宅起盘。</div></div></section>
+
+<section id="compass" class="section">
+ <div class="card">
+  <div class="eyebrow">LESSON 04 · 24 MOUNTAINS</div>
+  <h3>二十四山｜方位与度数学习</h3>
+  <p class="muted">二十四山把罗盘周天分为二十四个方位，每山按15°作为基础学习分区。此工具用于认识名称和角度，不替代专业罗盘实测，也不代表已经确认玄易的正式起盘分界规则。</p>
+  <div class="notice"><b>先认识结构</b><br>二十四山由十二地支、八天干（甲乙丙丁庚辛壬癸）及四卦（乾坤艮巽）组成。下方按常见罗盘方位顺序展示。</div>
+  <div class="compass-grid" id="mountainGrid"></div>
+  <div class="detail" id="mountainDetail" aria-live="polite"><div class="muted">点击任一山名，查看所属类别、方位及学习角度。</div></div>
+ </div>
+ <div class="card">
+  <div class="eyebrow">BEARING LEARNING TOOL</div>
+  <h3>输入度数，查看对应二十四山</h3>
+  <p class="muted">以正北为0°，顺时针增加；例如正东约90°、正南约180°、正西约270°。</p>
+  <label for="bearingInput">方位角度（0°–360°）</label>
+  <div class="actions"><button class="btn gold" type="button" id="openLiveCompass">🧭 打开手机罗盘</button></div>
+  <div class="two">
+   <input id="bearingInput" type="number" min="0" max="360" step="0.1" placeholder="例如：92.5">
+   <button class="btn gold" type="button" id="bearingCalc">查询对应方位</button>
+  </div>
+  <div class="detail" id="bearingResult"><div class="muted">输入角度后，系统会按每山15°的教学分区显示结果。</div></div>
+  <div class="notice warn" style="margin-top:12px">重要：临界线附近的读数需要特别谨慎。实际罗盘受磁偏差、仪器、测量位置及流派分界影响；本工具不能确认坐向，更不能自动判断下卦、替卦或空亡线。</div>
+ </div>
+ <div class="card">
+  <h3>八个方位与二十四山</h3>
+  <div class="two" id="directionGroups"></div>
+  <p class="mini">方位分组用于基础识别。专业排盘还需要核对二十四山、元龙阴阳、坐向关系及所采用的流派规则。</p>
+ </div>
+</section>
+
+<section id="house" class="section"><div class="card"><div class="eyebrow">HOUSE PROFILE · LOCAL STORAGE</div><h3>住宅资料记录</h3><p class="muted">先记录未来专业排盘可能需要的资料。当前资料只保存在这台设备的浏览器，不会上传云端。</p>
+<div class="card" id="guidedStart" style="margin-bottom:16px">
+  <div class="eyebrow">XUAN YI · BEGINNER GUIDE</div>
+  <h3>新手一步一步开始</h3>
+  <p class="muted">不需要一次填完。先了解每项资料，再按实际情况记录；不确定的内容可以暂时跳过。</p>
+  <div class="notice" id="guideProgress">学习进度：0 / 5 项已确认</div>
+  <div class="actions" style="margin:10px 0">
+    <button class="btn secondary" type="button" data-guide="name">① 住宅名称与地点</button>
+    <button class="btn secondary" type="button" data-guide="facing">② 坐向是什么</button>
+    <button class="btn secondary" type="button" data-guide="compass">③ 罗盘度数</button>
+    <button class="btn secondary" type="button" data-guide="dates">④ 房屋日期</button>
+    <button class="btn secondary" type="button" data-guide="review">⑤ 检查与保存</button>
+  </div>
+  <div class="detail" id="guideDetail" aria-live="polite">
+    <b>先从第一步开始</b>
+    <p>点击上面的步骤，玄易会解释需要填写什么、为什么需要，以及暂时不知道时该怎么办。</p>
+  </div>
+  <div class="actions">
+    <button class="btn gold" type="button" id="guideNext">开始第一步</button>
+    <button class="btn secondary" type="button" id="guideMark">标记此步骤已了解</button>
+  </div>
+</div>
+
+<form id="houseForm"><div class="formgrid"><div><label for="houseName">住宅名称 / 称呼</label><input id="houseName" placeholder="例如：自住房"></div><div><label for="place">地点（城市即可）</label><input id="place" placeholder="例如：Puchong, Selangor"></div><div><label for="facing">房屋向方（如已知）</label><input id="facing" placeholder="例如：坐北向南 / 未确定"></div><div><label for="degree">罗盘度数（如已测量）</label><p class="mini">未测量可留空；不要根据地图或大门外观猜度数。</p><input id="degree" placeholder="例如：180°；未测量可留空"><button class="btn secondary" type="button" id="openLiveCompassHouse" style="margin-top:7px">🧭 打开手机罗盘</button></div><div><label for="built">建造 / 完成日期</label><input id="built" type="date"></div><div><label for="renovated">重大装修日期</label><input id="renovated" type="date"></div><div><label for="moved">首次入伙日期</label><input id="moved" type="date"></div><div><label for="measure">坐向测量方式</label><select id="measure"><option value="">尚未测量</option><option>专业罗盘测量</option><option>手机指南针初测</option><option>图纸 / 建筑资料</option><option>其他</option></select></div></div><div style="margin-top:12px"><label for="notes">补充备注</label><textarea id="notes" rows="3" placeholder="例如：公寓单位、门口位置、是否曾大规模翻修等"></textarea></div><div class="card" style="box-shadow:none;margin-top:14px;background:#faf6ed">
+<h4>填写时不确定？看这里</h4>
+<p class="muted">这些资料不是每一项都必须现在填写。先填写你知道的，未知的可以留空。</p>
+<div class="two">
+<div><label>住宅名称</label><p class="mini">方便你辨认，例如「自住房」「父母家」。</p></div>
+<div><label>地点</label><p class="mini">填写城市或地区即可，不必提供完整门牌地址。</p></div>
+<div><label>房屋坐向</label><p class="mini">通常需要现场测量，不能只凭大门朝向猜测。未确定可留空。</p></div>
+<div><label>罗盘度数</label><p class="mini">记录测量读数及测量方式；手机指南针只能作为初步参考。</p></div>
+<div><label>建造 / 完成日期</label><p class="mini">可先记录你掌握的完工年份或日期，后续再核对。</p></div>
+<div><label>装修 / 入伙日期</label><p class="mini">分别记录重大装修与首次入住时间，暂不自行判断哪一个用于起盘。</p></div>
+</div>
+</div>
+<div class="actions"><button class="btn gold" type="submit">新增并保存住宅</button><button class="btn secondary" type="button" id="updateHouse">更新选中住宅</button></div>
+<div class="card" style="box-shadow:none;margin-top:14px;background:#faf6ed">
+<h4>我的住宅档案</h4>
+<p class="muted">可以保存多个住宅，例如自住房、父母家或投资房。选择档案后可读取、更新或删除。</p>
+<label for="savedHouseSelect">已保存的住宅</label>
+<select id="savedHouseSelect"><option value="">尚无住宅档案</option></select>
+<div class="actions">
+<button class="btn secondary" type="button" id="loadHouse">读取选中住宅</button>
+<button class="btn secondary" type="button" id="deleteHouse">删除选中住宅</button>
+<button class="btn secondary" type="button" id="exportHouse">导出全部备份</button>
+<button class="btn secondary" type="button" id="importHouseBtn">导入备份</button>
+<input id="importHouseFile" type="file" accept="application/json,.json" hidden>
+</div>
+</div></form><div class="notice warn" style="margin-top:14px">重要：目前不会根据这些资料生成吉凶结论或专业宅盘。房屋坐向、建造 / 装修 / 入伙时间的采用规则，必须先按确定的玄空流派核实。</div><div id="houseStatus" class="muted" style="margin-top:10px">尚未保存住宅资料。</div>
+<div class="card" style="box-shadow:none;margin-top:14px">
+<h4>玄易操作小助手</h4>
+<p class="muted">正式版会接入 AI，按你当前填写的项目逐步解答。现在先提供常见问题指引。</p>
+<div class="actions">
+<button class="btn secondary" type="button" data-help="facing">什么是坐向？</button>
+<button class="btn secondary" type="button" data-help="degree">罗盘度数怎么量？</button>
+<button class="btn secondary" type="button" data-help="dates">日期要填哪一个？</button>
+</div>
+<div class="detail" id="helpAnswer"><div class="muted">点选上方问题，查看填写指引。</div></div>
+</div>
+</div></section>
+<section id="rules" class="section"><div class="card"><div class="eyebrow">RESEARCH STANDARD 1.0</div><h3>玄易玄空飞星专业研究与计算规范</h3><p class="muted">本模块按已确认的项目规范推进。</p><ol><li>基础：洛书九宫、九星属性、顺飞逆飞、三元九运、流年与流月。</li><li>住宅：坐向与罗盘度数、建造 / 装修 / 入伙资料、运盘、山盘、向盘及宅盘变化。</li><li>AI 解读：九宫方位、山向星组合、时间变化、住宅空间及传统依据。</li></ol><h4>计算引擎原则</h4><ol><li>独立引擎，不与八字代码混合。</li><li>每盘记录输入资料、历法标准、规则及版本。</li><li>AI 不得自行编造九星位置或飞星盘。</li><li>不同流派独立配置，不随意混用。</li><li>核心算法具备测试案例与独立交叉验证。</li><li>资料不足时明确说明限制。</li></ol><h4>正式排盘开放前的待确认事项</h4><ul><li>基础流派与采用的经典 / 规则来源。</li><li>三元九运交接时刻与边界标准。</li><li>坐向测量、二十四山分界及兼向处理。</li><li>建造、装修、入伙时间的起盘规则。</li><li>山星、向星、流年、流月的飞布算法。</li><li>流派差异与版本管理。</li></ul><div class="notice">状态：个人体验版可用：九宫、九星、九运学习与住宅资料管理。专业住宅排盘引擎尚未验证，暂不提供正式吉凶判断。</div></div></section>
+<div class="footer">玄易 XUAN YI · AI Life Wisdom Advisor · Personal Edition 1.7<br>知命而不认命，明势而不迷信。<br>学习与文化参考，不替代现实中的专业判断。</div>
+</main><div class="toast" id="toast"></div>
+<div id="liveCompassModal" style="display:none;position:fixed;inset:0;background:#17140fdc;z-index:9999;align-items:center;justify-content:center;padding:18px;touch-action:pan-y">
+ <div style="background:#fffdf8;border-radius:22px;padding:20px;max-width:430px;width:100%;text-align:center;max-height:90vh;overflow:auto;position:relative;z-index:1;pointer-events:auto">
+  <div style="display:flex;justify-content:space-between;align-items:center"><b>玄易 · 手机电子罗盘</b><button type="button" class="btn secondary" id="closeLiveCompass">关闭</button></div>
+  <p class="muted">请远离车辆、金属门、电器及磁铁。手机平放，缓慢转动身体，等待读数稳定。</p>
+  <div id="compassDial" style="width:230px;height:230px;border:8px solid #d8c08f;border-radius:50%;margin:16px auto;position:relative;background:radial-gradient(circle,#fffdf8 55%,#f2e8d3 56%);display:grid;place-items:center">
+   <div style="position:absolute;top:7px;color:#a34c3e;font-weight:800">N</div><div style="position:absolute;bottom:7px">S</div><div style="position:absolute;left:10px">W</div><div style="position:absolute;right:10px">E</div>
+   <div id="compassNeedle" style="font-size:48px;color:#a34c3e;transform:rotate(0deg);transition:transform .15s">▲</div>
+   <div style="position:absolute;top:50%;left:50%;width:8px;height:8px;border-radius:50%;background:#29251f;transform:translate(-50%,-50%)"></div>
+  </div>
+  <div id="liveBearingValue" style="font-size:32px;font-weight:800;color:#987443">--.-°</div><div id="liveBearingLabel" class="muted">等待手机方向传感器…</div>
+  <div class="actions" style="justify-content:center"><button class="btn gold" id="startCompass" type="button">开始测量</button><button class="btn secondary" id="useCompassReading" type="button" disabled>使用这个度数</button></div>
+  <p class="mini">手机罗盘为初步参考，可能受磁场与设备传感器影响。请多次复测；临界线附近不要直接用于正式排盘。若无读数，请检查浏览器权限或改用专业罗盘。</p>
+ </div>
+</div>
+
+<script>
+const stars=[
+{n:1,name:'一白贪狼',element:'水',gua:'坎宫',key:'流动、智慧、人际、机会',desc:'传统象义常与水、流动、智慧、人际往来及机会联系。具体含义须结合所在宫位、同宫星曜、元运与实际盘局判断。'},
+{n:2,name:'二黑巨门',element:'土',gua:'坤宫',key:'土地、承载、母性、稳定',desc:'传统象义常与土、承载、田宅、母性及稳定相关。不能脱离宅盘和时运，单凭星名断定吉凶。'},
+{n:3,name:'三碧禄存',element:'木',gua:'震宫',key:'行动、成长、竞争、声响',desc:'传统象义常与木、行动、成长、竞争及声音相关。实际解释需结合飞临宫位和其他星曜。'},
+{n:4,name:'四绿文曲',element:'木',gua:'巽宫',key:'学习、文书、表达、文化',desc:'传统象义常与木、学习、文昌、文书、表达及文化相关。不同传承对具体事项的取象可能不同。'},
+{n:5,name:'五黄廉贞',element:'土',gua:'中宫',key:'中位、变化、核心、需审慎',desc:'传统体系中常特别重视五黄。不能仅凭五黄出现就制造恐惧；需核对盘局、时间、流派及实际环境。'},
+{n:6,name:'六白武曲',element:'金',gua:'乾宫',key:'领导、规则、执行、资源',desc:'传统象义常与金、领导、规则、执行力及资源相关。其作用取决于元运、宫位和组合。'},
+{n:7,name:'七赤破军',element:'金',gua:'兑宫',key:'沟通、口舌、技艺、变化',desc:'传统象义常与金、沟通、口舌、技艺及变化联系。不能将单一象义直接等同现实事件。'},
+{n:8,name:'八白左辅',element:'土',gua:'艮宫',key:'积累、山、稳定、阶段转换',desc:'传统象义常与土、山、积累、稳定及阶段转换相关。九运背景下的旺衰判断必须依据所采用的体系。'},
+{n:9,name:'九紫右弼',element:'火',gua:'离宫',key:'光明、文化、审美、显现',desc:'传统象义常与火、光明、文化、审美及显现相关。当前常见年表处于九运，但不能因此把所有九紫位置都视为同一性质。'}];
+const lo=[{n:4,gua:'巽',dir:'东南'},{n:9,gua:'离',dir:'南'},{n:2,gua:'坤',dir:'西南'},{n:3,gua:'震',dir:'东'},{n:5,gua:'中',dir:'中央'},{n:7,gua:'兑',dir:'西'},{n:8,gua:'艮',dir:'东北'},{n:1,gua:'坎',dir:'北'},{n:6,gua:'乾',dir:'西北'}];
+function toast(t){let x=document.getElementById('toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),1900)}
+function go(id){document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.tab)));
+function showStar(n){const s=stars.find(x=>x.n===n);document.getElementById('palaceDetail').innerHTML=`<div class="big">${s.n} · ${s.name}</div><b>${s.gua}｜五行属${s.element}</b><p>${s.desc}</p><span class="mini">传统象义关键词：${s.key}</span>`;document.querySelectorAll('.cell').forEach(c=>c.classList.toggle('selected',Number(c.dataset.n)===n));}
+const grid=document.getElementById('grid9');lo.forEach(p=>{let s=stars.find(x=>x.n===p.n);let b=document.createElement('button');b.className='cell';b.dataset.n=p.n;b.innerHTML=`<span class="num">${p.n}</span><span class="star">${s.name}</span><span class="gua">${p.gua}宫 · ${p.dir}</span><span class="elem">${s.element}行</span>`;b.addEventListener('click',()=>showStar(p.n));grid.appendChild(b)});
+const sl=document.getElementById('starList');stars.forEach(s=>{let b=document.createElement('button');b.className='starbtn';b.innerHTML=`<b>${s.n} · ${s.name}</b><span>五行：${s.element}</span>`;b.addEventListener('click',()=>{document.querySelectorAll('.starbtn').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('starDetail').innerHTML=`<div class="big">${s.n} · ${s.name}</div><b>${s.gua}｜五行属${s.element}</b><p>${s.desc}</p><span class="mini">传统象义关键词：${s.key}</span>`});sl.appendChild(b)});
+const periods=[['上元','一运','1864–1883','一白','一白贪狼星，五行属水。此处介绍常见三元九运年表，不代表个人命运或住宅宅盘。'],['上元','二运','1884–1903','二黑','二黑巨门星，五行属土。此处介绍常见三元九运年表。'],['上元','三运','1904–1923','三碧','三碧禄存星，五行属木。此处介绍常见三元九运年表。'],['中元','四运','1924–1943','四绿','四绿文曲星，五行属木。此处介绍常见三元九运年表。'],['中元','五运','1944–1963','五黄','五黄廉贞星，五行属土。此处介绍常见三元九运年表。'],['中元','六运','1964–1983','六白','六白武曲星，五行属金。此处介绍常见三元九运年表。'],['下元','七运','1984–2003','七赤','七赤破军星，五行属金。此处介绍常见三元九运年表。'],['下元','八运','2004–2023','八白','八白左辅星，五行属土。此处介绍常见三元九运年表。'],['下元','九运','2024–2043','九紫','九紫右弼星，五行属火。常见年表将2024–2043列为下元九运；交运精确时刻须按选定规则核实。']];const pc=document.getElementById('periods');
+function selectPeriod(i,scroll=false){
+ const p=periods[i];
+ document.querySelectorAll('.period').forEach((x,j)=>{x.classList.toggle('selected',j===i);x.setAttribute('aria-pressed',j===i?'true':'false')});
+ document.getElementById('periodDetail').innerHTML=`<div class="big">${p[1]} · ${p[3]}</div><b>${p[0]}｜${p[2]}</b><p>${p[4]}</p><span class="mini">提示：运年表不能单独决定某住宅的旺衰，仍需结合已确认流派及完整宅盘。</span>`;
+ if(scroll) document.getElementById('periodDetail').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+periods.forEach((p,i)=>{
+ let d=document.createElement('button');d.type='button';d.className='period';d.setAttribute('aria-label',`${p[1]}，${p[2]}，当运星${p[3]}，点击查看详情`);d.setAttribute('aria-pressed','false');
+ d.innerHTML=`<small>${p[0]}${i===8?' · 当前年表所处运期':''}</small><b>${p[1]}</b><div>${p[2]}</div><small>当运星：${p[3]}</small><span class="tap">点击查看详情</span>`;
+ d.addEventListener('click',()=>selectPeriod(i,true));pc.appendChild(d);
+});
+selectPeriod(8,false);document.getElementById('currentYearNote').textContent=`当前公历年份为 ${new Date().getFullYear()} 年；按常见年表处于下元九运（2024–2043）。此信息仅用于学习时间框架，不等于自动完成住宅起盘。`;
+
+const keys=['houseName','place','facing','degree','built','renovated','moved','measure','notes'];
+const PROFILE_KEY='xuanyi_house_profiles';
+function readForm(){let o={};keys.forEach(k=>o[k]=document.getElementById(k).value);return o}
+function fillForm(o){keys.forEach(k=>document.getElementById(k).value=o?.[k]||'')}
+function getProfiles(){
+ try{
+  const raw=localStorage.getItem(PROFILE_KEY);
+  if(raw){const parsed=JSON.parse(raw);return Array.isArray(parsed)?parsed:[]}
+  // Migrate the previous single-house format once.
+  const legacy=localStorage.getItem('xuanyi_house_profile');
+  if(legacy){const old=JSON.parse(legacy);const migrated=[{id:'legacy-'+Date.now(),name:old.houseName||'旧住宅档案',updatedAt:new Date().toISOString(),data:old}];localStorage.setItem(PROFILE_KEY,JSON.stringify(migrated));return migrated}
+ }catch(e){}
+ return [];
+}
+function putProfiles(list){localStorage.setItem(PROFILE_KEY,JSON.stringify(list));renderProfiles()}
+function selectedProfileId(){return document.getElementById('savedHouseSelect').value}
+function renderProfiles(keepId=''){
+ const list=getProfiles(),sel=document.getElementById('savedHouseSelect'),previous=keepId||sel.value;
+ sel.innerHTML='';
+ if(!list.length){sel.add(new Option('尚无住宅档案',''));return}
+ list.forEach(p=>{const label=(p.name||p.data?.houseName||'未命名住宅')+' · '+new Date(p.updatedAt||Date.now()).toLocaleDateString();sel.add(new Option(label,p.id))});
+ if(list.some(p=>p.id===previous))sel.value=previous;
+ else sel.selectedIndex=0;
+}
+document.getElementById('houseForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const data=readForm(),name=(data.houseName||'未命名住宅').trim();
+ const list=getProfiles(),id='house-'+Date.now()+'-'+Math.random().toString(36).slice(2,7);
+ list.push({id,name,updatedAt:new Date().toISOString(),data});
+ putProfiles(list);document.getElementById('savedHouseSelect').value=id;
+ document.getElementById('houseStatus').textContent='已新增住宅档案「'+name+'」，保存在本机浏览器。';
+ toast('住宅档案已新增');
+});
+document.getElementById('updateHouse').addEventListener('click',()=>{
+ const id=selectedProfileId();if(!id){toast('请先选择要更新的住宅');return}
+ const list=getProfiles(),idx=list.findIndex(p=>p.id===id);if(idx<0){toast('找不到该住宅档案');return}
+ const data=readForm(),name=(data.houseName||'未命名住宅').trim();
+ list[idx]={...list[idx],name,updatedAt:new Date().toISOString(),data};
+ putProfiles(list);document.getElementById('savedHouseSelect').value=id;
+ document.getElementById('houseStatus').textContent='住宅档案「'+name+'」已更新。';toast('住宅档案已更新');
+});
+document.getElementById('loadHouse').addEventListener('click',()=>{
+ const id=selectedProfileId(),p=getProfiles().find(x=>x.id===id);
+ if(!p){toast('请先选择住宅档案');return}
+ fillForm(p.data);document.getElementById('houseStatus').textContent='已读取住宅档案「'+(p.name||'未命名住宅')+'」。';
+});
+document.getElementById('deleteHouse').addEventListener('click',()=>{
+ const id=selectedProfileId();if(!id){toast('请先选择住宅档案');return}
+ const list=getProfiles(),p=list.find(x=>x.id===id);
+ if(!p)return;
+ if(confirm('确定删除「'+(p.name||'未命名住宅')+'」这份本机档案吗？')){
+  const next=list.filter(x=>x.id!==id);putProfiles(next);fillForm({});
+  document.getElementById('houseStatus').textContent='已删除所选住宅档案。';toast('住宅档案已删除');
+ }
+});
+renderProfiles();
+if('serviceWorker'in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+
+
+// Export all saved house profiles as one portable JSON backup.
+document.getElementById('exportHouse')?.addEventListener('click',()=>{
+ const profiles=getProfiles();
+ if(!profiles.length){toast('目前没有已保存的住宅档案');return}
+ const blob=new Blob([JSON.stringify({app:'玄易 XUAN YI',version:'1.5',exportedAt:new Date().toISOString(),profiles},null,2)],{type:'application/json'});
+ const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='玄易住宅档案全部备份.json';a.click();URL.revokeObjectURL(url);toast('全部住宅档案已导出');
+});
+const helpText={
+ facing:['什么是房屋坐向？','坐向是传统风水排盘使用的方向信息，通常需要按选定流派的测量方法确定。不能简单把大门朝向直接当成坐向。若暂时不清楚，请留空，之后再由专业测量或进一步指导确认。'],
+ degree:['罗盘度数怎么量？','先不要急着用手机读数作为正式依据。周边金属、电器、车辆及磁场都可能影响指南针。正式测量应按统一测量规范，在适当位置多次复测，并记录仪器、位置、读数与现场条件。玄易正式版会提供分步骤教学。'],
+ dates:['日期要填哪一个？','本表先分别记录建造 / 完成日期、重大装修日期、首次入伙日期。不同玄空流派对起盘时间的取用可能不同，所以先完整记录事实，不在资料录入阶段自行决定起盘日期。']
+};
+document.querySelectorAll('[data-help]').forEach(b=>b.addEventListener('click',()=>{
+ const x=helpText[b.dataset.help];document.getElementById('helpAnswer').innerHTML=`<b>${x[0]}</b><p>${x[1]}</p><span class="mini">此处为学习指引，不构成专业测量或正式起盘规则。</span>`;
+}));
+
+
+
+// Import multi-house backup; accepts earlier single-house backup as well.
+document.getElementById('importHouseBtn')?.addEventListener('click',()=>document.getElementById('importHouseFile').click());
+document.getElementById('importHouseFile')?.addEventListener('change',async e=>{
+ const f=e.target.files?.[0];if(!f)return;
+ try{
+  const obj=JSON.parse(await f.text());let incoming=[];
+  if(Array.isArray(obj.profiles))incoming=obj.profiles;
+  else if(obj.house&&typeof obj.house==='object')incoming=[{id:'import-'+Date.now(),name:obj.house.houseName||'导入住宅',updatedAt:new Date().toISOString(),data:obj.house}];
+  else if(obj.data&&typeof obj.data==='object')incoming=[obj];
+  else throw new Error('invalid');
+  const existing=getProfiles();
+  incoming.forEach((p,i)=>{const data=p.data||p.house||{};if(!data||typeof data!=='object')return;existing.push({id:'import-'+Date.now()+'-'+i+'-'+Math.random().toString(36).slice(2,5),name:p.name||data.houseName||'导入住宅',updatedAt:new Date().toISOString(),data})});
+  putProfiles(existing);
+  document.getElementById('houseStatus').textContent='已导入 '+incoming.length+' 份住宅档案并保存到本机。';
+  toast('住宅档案导入成功');
+ }catch(err){toast('无法读取备份，请确认 JSON 文件格式')}
+ e.target.value='';
+});
+
+
+
+// 玄易 1.6：新手逐步引导（本机交互，不连接实时 AI）
+const guideSteps=[
+ {id:'name',title:'① 住宅名称与地点',body:'给住宅取一个容易辨认的名称，例如「自住房」「父母家」。地点先写城市或地区即可，不需要在这个学习原型里提供完整门牌地址。',field:'houseName'},
+ {id:'facing',title:'② 坐向是什么？',body:'坐向是传统玄空排盘使用的方向信息，通常要依照所采用流派的测量规范确定。它不一定等同于大门朝向。若暂时不确定，请选择或填写「未确定」，不要猜测。',field:'facing'},
+ {id:'compass',title:'③ 罗盘度数怎么记录？',body:'正式测量会受到金属、电器、车辆和磁场影响。手机指南针只适合初步认识方向，不应直接当成专业排盘的最终依据。正式版会要求记录测量位置、工具、读数及复测情况。',field:'degree'},
+ {id:'dates',title:'④ 房屋日期填哪一个？',body:'先分别记录建造／完成日期、重大装修日期、首次入伙日期。不同玄空流派对起盘时间的取用可能不同，因此目前先保存事实，不自行认定哪一个日期决定元运。',field:'built'},
+ {id:'review',title:'⑤ 检查与保存',body:'检查已知资料是否准确。未知项目可以留空。点击「新增并保存住宅」建立档案；以后可以在「我的住宅档案」中读取、更新、导出或导入。保存仅发生在当前浏览器本机。',field:null}
+];
+let guideIndex=0;
+let guideDone=new Set();
+function renderGuide(){
+ const s=guideSteps[guideIndex];
+ document.getElementById('guideDetail').innerHTML=`<b>${s.title}</b><p>${s.body}</p><span class="mini">第 ${guideIndex+1} / ${guideSteps.length} 步</span>`;
+ document.querySelectorAll('[data-guide]').forEach(b=>b.classList.toggle('selected',b.dataset.guide===s.id));
+ document.getElementById('guideNext').textContent=guideIndex===guideSteps.length-1?'回到第一步':'下一步';
+ document.getElementById('guideProgress').textContent=`学习进度：${guideDone.size} / ${guideSteps.length} 项已了解`;
+ document.getElementById('guideMark').textContent=guideDone.has(s.id)?'取消已了解标记':'标记此步骤已了解';
+}
+document.querySelectorAll('[data-guide]').forEach(b=>b.addEventListener('click',()=>{
+ guideIndex=guideSteps.findIndex(s=>s.id===b.dataset.guide);renderGuide();
+}));
+document.getElementById('guideNext')?.addEventListener('click',()=>{
+ guideIndex=(guideIndex+1)%guideSteps.length;renderGuide();
+});
+document.getElementById('guideMark')?.addEventListener('click',()=>{
+ const id=guideSteps[guideIndex].id;
+ if(guideDone.has(id))guideDone.delete(id);else guideDone.add(id);
+ renderGuide();
+});
+renderGuide();
+
+
+// 玄易 1.7：二十四山学习数据。角度采用北0°、顺时针增加的教学分区。
+const mountains=[
+ ['子','地支','北','坎'],['癸','天干','北','坎'],['丑','地支','东北','艮'],
+ ['艮','卦位','东北','艮'],['寅','地支','东北','艮'],['甲','天干','东','震'],
+ ['卯','地支','东','震'],['乙','天干','东','震'],['辰','地支','东南','巽'],
+ ['巽','卦位','东南','巽'],['巳','地支','东南','巽'],['丙','天干','南','离'],
+ ['午','地支','南','离'],['丁','天干','南','离'],['未','地支','西南','坤'],
+ ['坤','卦位','西南','坤'],['申','地支','西南','坤'],['庚','天干','西','兑'],
+ ['酉','地支','西','兑'],['辛','天干','西','兑'],['戌','地支','西北','乾'],
+ ['乾','卦位','西北','乾'],['亥','地支','西北','乾'],['壬','天干','北','坎']
+];
+function angleText(v){let n=((v%360)+360)%360;return Number.isInteger(n)?`${n}°`:`${n.toFixed(1)}°`}
+function mountainRange(i){
+ const center=i*15, start=(center-7.5+360)%360, end=(center+7.5)%360;
+ return start>end?`${angleText(start)} – 360° / 0° – ${angleText(end)}`:`${angleText(start)} – ${angleText(end)}`;
+}
+function mountainIndex(deg){return Math.floor((((deg%360)+360)%360+7.5)/15)%24}
+function showMountain(i){
+ const m=mountains[i],center=i*15,op=(i+12)%24,om=mountains[op];
+ document.querySelectorAll('.mountain-btn').forEach((b,j)=>b.classList.toggle('selected',i===j));
+ document.getElementById('mountainDetail').innerHTML=`<div class="big">${m[0]}山</div><b>${m[1]} · ${m[2]}方 · ${m[3]}卦</b><p>教学中心角度：${angleText(center)}<br>基础15°分区：${mountainRange(i)}</p><span class="mini">对向参考：${om[0]}山（相差180°）。具体坐向认定仍须按测量规范确认。</span>`;
+}
+const mg=document.getElementById('mountainGrid');
+mountains.forEach((m,i)=>{
+ const b=document.createElement('button');b.type='button';b.className='mountain-btn';b.innerHTML=`<b>${m[0]}</b><span>${m[1]} · ${m[2]}</span>`;
+ b.setAttribute('aria-label',`${m[0]}山，${m[1]}，${m[2]}方，中心角度${i*15}度`);
+ b.addEventListener('click',()=>showMountain(i));mg.appendChild(b);
+});
+const groups=[
+ ['北','壬 · 子 · 癸','坎'],['东北','丑 · 艮 · 寅','艮'],
+ ['东','甲 · 卯 · 乙','震'],['东南','辰 · 巽 · 巳','巽'],
+ ['南','丙 · 午 · 丁','离'],['西南','未 · 坤 · 申','坤'],
+ ['西','庚 · 酉 · 辛','兑'],['西北','戌 · 乾 · 亥','乾']
+];
+document.getElementById('directionGroups').innerHTML=groups.map(g=>`<div class="direction-card"><b>${g[0]}方 · ${g[2]}卦</b><div>${g[1]}</div></div>`).join('');
+
+// 手机电子罗盘：使用设备方向传感器；不支持时明确提示，不伪造读数。
+let liveHeading=null, compassListening=false, compassTimer=null, compassEvents=0, compassLastEvent=null;
+function openCompass(){const modal=document.getElementById('liveCompassModal');if(!modal){alert('罗盘窗口尚未加载，请刷新页面后重试。');return;}modal.style.display='flex';document.getElementById('liveBearingLabel').textContent='点击“开始测量”，允许方向传感器权限。';}
+function stopCompass(){window.removeEventListener('deviceorientation',onDeviceOrientation,true);window.removeEventListener('deviceorientationabsolute',onDeviceOrientation,true);compassListening=false;if(compassTimer){clearTimeout(compassTimer);compassTimer=null;}}
+function closeCompass(){stopCompass();const modal=document.getElementById('liveCompassModal');if(modal)modal.style.display='none';}
+document.getElementById('openLiveCompass').addEventListener('click',openCompass);
+document.getElementById('openLiveCompassHouse').addEventListener('click',openCompass);
+document.getElementById('closeLiveCompass').addEventListener('click',closeCompass);
+document.getElementById('liveCompassModal').addEventListener('click',e=>{if(e.target.id==='liveCompassModal')closeCompass();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCompass();});
+function onDeviceOrientation(e){
+ compassEvents++; compassLastEvent=e.type;
+ let h=null;
+ if(typeof e.webkitCompassHeading==='number' && Number.isFinite(e.webkitCompassHeading)) h=e.webkitCompassHeading;
+ else if(typeof e.alpha==='number' && Number.isFinite(e.alpha)) h=(360-e.alpha)%360;
+ if(h===null)return;
+ liveHeading=(h+360)%360;
+ document.getElementById('liveBearingValue').textContent=liveHeading.toFixed(1)+'°';
+ document.getElementById('liveBearingLabel').textContent='已收到传感器数据（'+e.type+'）· '+(e.webkitCompassHeading!==undefined?'设备罗盘方向':'设备方向估算');
+ document.getElementById('compassNeedle').style.transform=`rotate(${liveHeading}deg)`;
+ document.getElementById('useCompassReading').disabled=false;
+}
+document.getElementById('startCompass').addEventListener('click',async()=>{
+ try{
+  liveHeading=null;compassEvents=0;compassLastEvent=null;
+  document.getElementById('liveBearingValue').textContent='---°';
+  document.getElementById('useCompassReading').disabled=true;
+  if(!('DeviceOrientationEvent' in window)){document.getElementById('liveBearingLabel').textContent='诊断：浏览器没有 DeviceOrientationEvent 接口。请使用系统指南针或专业罗盘。';return;}
+  if(!window.isSecureContext){document.getElementById('liveBearingLabel').textContent='诊断：当前页面不是安全网页环境（HTTPS）。本地 content:// 文件可能无法授权方向传感器。请先通过 GitHub Pages 的 HTTPS 网址打开，再点击开始测量。';return;}
+  if(typeof DeviceOrientationEvent.requestPermission==='function'){
+   const permission=await DeviceOrientationEvent.requestPermission();
+   if(permission!=='granted'){document.getElementById('liveBearingLabel').textContent='诊断：方向传感器权限未获批准。';return;}
+  }
+  stopCompass();
+  window.addEventListener('deviceorientation',onDeviceOrientation,true);
+  window.addEventListener('deviceorientationabsolute',onDeviceOrientation,true);
+  compassListening=true;
+  document.getElementById('liveBearingLabel').textContent='权限已处理，正在等待传感器数据…';
+  compassTimer=setTimeout(()=>{
+   if(liveHeading===null){
+    const secure=window.isSecureContext?'安全上下文：是':'安全上下文：否（本地 content:// 页面可能限制传感器）';
+    document.getElementById('liveBearingLabel').textContent='诊断：已等待 8 秒，仍未收到有效角度。'+secure+'；收到事件 '+compassEvents+' 次。建议用 HTTPS 网页打开，或使用系统指南针输入度数。';
+   }
+  },8000);
+ }catch(err){document.getElementById('liveBearingLabel').textContent='启动失败：'+(err.name||'错误')+' '+(err.message||'请检查浏览器权限及设备支持。');}
+});
+document.getElementById('useCompassReading').addEventListener('click',()=>{
+ if(liveHeading===null)return;
+ const v=liveHeading.toFixed(1);
+ const bi=document.getElementById('bearingInput');if(bi)bi.value=v;
+ const di=document.getElementById('degree');if(di)di.value=v;
+ const measure=document.getElementById('measure');if(measure)measure.value='手机指南针初测';
+ const calc=document.getElementById('bearingCalc');if(calc)calc.click();
+ closeCompass();toast('已填入手机初测度数，请复测确认');
+});
+
+document.getElementById('bearingCalc').addEventListener('click',()=>{
+ const raw=document.getElementById('bearingInput').value;
+ if(raw.trim()===''){toast('请先输入0°至360°的角度');return}
+ let deg=Number(raw);
+ if(!Number.isFinite(deg)||deg<0||deg>360){toast('角度请填写0至360之间的数字');return}
+ if(deg===360)deg=0;
+ const i=mountainIndex(deg),m=mountains[i],center=i*15;
+ document.getElementById('bearingResult').innerHTML=`<div class="big">${m[0]}山</div><b>${angleText(deg)} · ${m[1]} · ${m[2]}方</b><p>按本工具的基础15°分区，归入${m[0]}山；该山教学范围：${mountainRange(i)}，中心角度：${angleText(center)}。</p><span class="mini">仅为数学分区演示，不等于现场测量结果或正式坐向判断。</span>`;
+ showMountain(i);
+});
+
+</script>
+
+
+
+</body></html>
